@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -79,7 +81,8 @@ the notes of the version's GitHub Release.
 - "Test the DWD sources" button in the configuration screen; optional
   forecast station override.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/LM1LC3N7/gladys-dwd/releases/tag/v1.0.0
