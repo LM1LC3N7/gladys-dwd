@@ -109,3 +109,5 @@ Never edit `version` or `docker_image` by hand.
 
 Apache-2.0 (see `LICENSE`). Data: Deutscher Wetterdienst open data
 (GeoNutzungsverordnung), see `NOTICE`.
+
+DWD and its logo are trademarks of Deutscher Wetterdienst. This integration is unofficial and is not affiliated with, endorsed or sponsored by Deutscher Wetterdienst.

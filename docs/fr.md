@@ -269,3 +269,5 @@ Umweltbundesamt, données des réseaux de mesure des Länder et de l’UBA
 (Datenlizenz Deutschland – Namensnennung – 2.0) ; les conseils sont ceux
 de l’Umweltbundesamt, abrégés. Cette intégration n’est ni affiliée ni
 approuvée par le Deutscher Wetterdienst ou l’Umweltbundesamt.
+
+DWD et son logo sont des marques de Deutscher Wetterdienst. Cette intégration est non officielle, sans lien avec Deutscher Wetterdienst ni approuvée par Deutscher Wetterdienst.

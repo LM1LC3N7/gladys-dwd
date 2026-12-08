@@ -245,3 +245,5 @@ of the Länder and of the UBA (Datenlizenz Deutschland – Namensnennung –
 2.0); the advice is the Umweltbundesamt's, shortened. This integration is
 neither affiliated with nor endorsed by the Deutscher Wetterdienst or the
 Umweltbundesamt.
+
+DWD and its logo are trademarks of Deutscher Wetterdienst. This integration is unofficial and is not affiliated with, endorsed or sponsored by Deutscher Wetterdienst.

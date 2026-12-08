@@ -42,3 +42,4 @@
 - [ ] A "rain in the next hour" trigger from the RV radar forecast.
 - [ ] Austria (GeoSphere) and Switzerland (MeteoSwiss) warnings for the
       MOSMIX users there.
+- 2026-12-08 — Logo: permitted; https://www.dwd.de/DE/service/rechtliche_hinweise/rechtliche_hinweise_node.html (web content incl. graphics reusable under CC BY 4.0 with source credit); logo = header logo.png on https://www.dwd.de (42x70 only size offered); holder = Deutscher Wetterdienst as author named on that page.
