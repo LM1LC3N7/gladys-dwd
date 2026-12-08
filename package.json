@@ -1,6 +1,6 @@
 {
   "name": "gladys-dwd",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "private": true,
   "description": "Deutscher Wetterdienst (DWD) weather provider for Gladys Assistant: MOSMIX forecasts, hourly observations, official warnings, pollen and UV index, radar.",
   "type": "module",

@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of DWD (with its trademark notice)
@@ -85,7 +87,8 @@ the notes of the version's GitHub Release.
 - "Test the DWD sources" button in the configuration screen; optional
   forecast station override.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.2.2...HEAD
+[1.2.2]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/LM1LC3N7/gladys-dwd/compare/v1.0.0...v1.1.0
